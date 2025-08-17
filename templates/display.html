@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Results of Liver Function Prediction</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-image: url(/static/kesehatan.jpg);
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+            padding: 20px;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        form {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            text-align: left;
+            max-width: 600px;
+            width: 100%;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        h2 {
+            color: #333;
+        }
+
+        p {
+            background-color: #fff;
+            padding: 10px;
+            margin: 5px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            display: inline-block;
+            width: 100%;
+            box-sizing: border-box;
+            text-align: left;
+        }
+
+        b {
+            color: #4285f4;
+        }
+
+        a {
+            color: #fff;
+            text-decoration: none;
+            background-color: #4285f4;
+            padding: 10px 20px;
+            border-radius: 5px;
+            display: inline-block;
+            margin-top: 20px;
+        }
+
+        a:hover {
+            background-color: #2c76f4;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <h2>Results of Liver Function Prediction</h2>
+
+        <p><b>Age:</b> {{age}}</p>
+        <p><b>Gender:</b> {{gender}}</p>
+        <p><b>Total Bilirubin:</b> {{total_bilirubin}}</p>
+        <p><b>Direct Bilirubin:</b> {{direct_bilirubin}}</p>
+        <p><b>Alkaline Phosphotase:</b> {{alkaline_phosphotase}}</p>
+        <p><b>Alamine Aminotransferase:</b> {{alamine_aminotransferase}}</p>
+        <p><b>Aspartate Aminotransferase:</b> {{aspartate_aminotransferase}}</p>
+        <p><b>Total Proteins:</b> {{total_proteins}}</p>
+        <p><b>Albumin:</b> {{albumin}}</p>
+        <p><b>Albumin and Globulin Ratio:</b> {{albumin_and_globulin_ratio}}</p>
+
+        <p><b>ARR:</b> {{arr}}</p>
+
+        <p><b>Prediction:</b> {{predict}} ({{predict_str}})</p>
+
+        <a href="/">Back to Home</a>
+    </form>
+</body>
+</html>
